@@ -8,6 +8,7 @@ Kuis daring Sumatif Akhir Semester **Baca Tulis Al-Qur'an (BTA)**, dibangun dari
 | `kuis-bta-kelas6.html` | SAS BTA Kelas VI: 20 soal, 90 menit, KKTP 75 |
 | `config-kuis.js` | URL Google Apps Script (kosong = mode mandiri) |
 | `apps-script/` | Script penerima nilai ke Google Sheet dan cara memasangnya |
+| `pai-x/` | Ujian Semester 1 PAI Kelas X SMA Islam Athirah Bone: 25 PG + 5 essai, 120 menit. Kunci tidak ada di halaman; nilai PG dihitung Apps Script. Lihat `pai-x/apps-script/README.md`. |
 
 Soal disimpan di blok `window.KUIS_DATA` di dalam file kuis. Untuk mencoba tanpa mengirim nilai, buka `kuis-bta-kelas6.html?pratinjau`.
 
